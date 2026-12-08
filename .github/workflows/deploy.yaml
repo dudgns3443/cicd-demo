@@ -7,10 +7,10 @@ on:
 env:
    AWS_REGION: ap-northeast-2
    ECR_ROOT_URL: 220576703265.dkr.ecr.ap-northeast-2.amazonaws.com
-   ECR_URL: 220576703265.dkr.ecr.ap-northeast-2.amazonaws.com/cicd-demo:latest
-   ECS_CLUSTER_NAME: cicd-demo
-   ECS_SERVICE_NAME: cicd-demo-product-service
-   ECS_TASK_DEFI: cicd-demo
+   ECR_URL: 220576703265.dkr.ecr.ap-northeast-2.amazonaws.com/ecs-demo:latest
+   ECS_CLUSTER_NAME: ecs-demo-cluster
+   ECS_SERVICE_NAME: ecs-demo-service
+   ECS_TASK_DEFI: ecs-demo-task
    AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
    AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
 jobs:
